@@ -1,0 +1,210 @@
+Using the following code, please make some suggestions for a smarter layout with some suggested additions; <!DOCTYPE html>
+
+
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Luxe Locks Lounge | Luxury Hair Salon Dublin</title>
+<style>
+  :root {
+    --gold: #c5a572;
+    --gold-light: #e6d5b8;
+    --black: #1c1c1c;
+    --charcoal: #2b2b2b;
+    --white: #fff;
+    --cream: #faf7f2;
+    --transition: all 0.6s ease;
+  }
+
+{margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif;}
+body {
+color:var(--black);
+background:linear-gradient(180deg,#faf7f2,#f5f0e6);
+line-height:1.6;
+overflow-x:hidden;
+}
+body.lock-scroll{overflow:hidden;}
+a{text-decoration:none;}
+
+
+.fade-in{opacity:0;transform:translateY(40px);transition:var(--transition);}
+.fade-in.visible{opacity:1;transform:translateY(0);}
+
+
+/* HERO */
+.hero{
+position:relative;
+height:20vh;
+display:flex;justify-content:center;align-items:center;text-align:center;
+color:var(--white);
+background:url('https://i.postimg.cc/PxgtRKqM/Reception-Area.png') center/cover no-repeat;
+}
+.hero::before{
+content:"";position:absolute;inset:0;
+background:linear-gradient(to bottom right,rgba(0,0,0,0.4),rgba(0,0,0,0.6));
+z-index:1;
+}
+.hero-content{position:relative;z-index:2;max-width:800px;padding:0 1.5rem;}
+.hero h1{font-size:2.2rem;color:var(--gold-light);margin-bottom:0.6rem;text-shadow:0 4px 12px rgba(0,0,0,0.6);}
+.hero p{font-size:1rem;color:#f8f8f8;margin-bottom:1rem;text-shadow:0 2px 6px rgba(0,0,0,0.6);}
+.hero .btn{background:var(--gold);color:var(--white);padding:0.6rem 1.5rem;border-radius:30px;font-weight:600;border:none;cursor:pointer;transition:var(--transition);}
+.hero .btn:hover{background:#b5945e;}
+
+
+nav{
+display:flex;justify-content:center;background:var(--gold);padding:0.8rem;flex-wrap:wrap;
+box-shadow:0 2px 5px rgba(0,0,0,0.15);position:sticky;top:0;z-index:10;
+}
+nav a{color:var(--white);margin:0 1rem;font-weight:500;transition:all 0.3s;}
+nav a:hover{color:var(--black);}
+
+
+section{
+background:var(--white);border-radius:15px;padding:2rem;margin:2rem auto;max-width:1100px;
+box-shadow:0 3px 8px rgba(0,0,0,0.05);
+}
+section h2{text-align:center;font-size:2rem;color:var(--gold);margin-bottom:1rem;}
+
+
+/* SERVICES */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:1rem;}
+@media(max-width:900px){.services-grid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:600px){.services-grid{grid-template-columns:1fr;}}
+.service-card{
+background:var(--charcoal);color:var(--white);border-radius:12px;padding:1.5rem;text-align:center;
+transition:all 0.4s ease;box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+.service-card:hover{transform:translateY(-5px);background:var(--black);}
+.service-icon{font-size:2rem;color:var(--gold);margin-bottom:0.5rem;}
+.service-card h3{color:var(--gold-light);margin-bottom:0.5rem;}
+
+
+/* TEAM */
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;margin-top:1rem;}
+.team-member{
+background:var(--white);border-radius:12px;text-align:center;padding:1.5rem;
+box-shadow:0 3px 8px rgba(0,0,0,0.08);transition:all 0.4s ease;
+}
+.team-member:hover{transform:translateY(-5px);}
+.team-member img{
+width:100%;height:230px;object-fit:cover;border-radius:10px;margin-bottom:1rem;background:#ddd;
+}
+.team-member h3{color:var(--black);margin-bottom:0.3rem;}
+.team-member p.role{color:var(--gold);font-weight:500;margin-bottom:0.5rem;}
+
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;margin-top:1rem;}
+.contact-info,.contact-form{
+position:relative;background:var(--charcoal);color:var(--white);
+border-radius:12px;padding:1.5rem;box-shadow:0 4px 10px rgba(0,0,0,0.15);overflow:hidden;
+}
+.contact-form::before{
+content:"";position:absolute;inset:0;
+background:url('https://i.postimg.cc/HW8n98Lz/Niamh-O-Connor.png') center/cover no-repeat;
+opacity:0.25;filter:blur(4px);z-index:0;
+}
+.contact-form *{position:relative;z-index:1;}
+input,textarea{margin-bottom:1rem;padding:0.7rem;border-radius:6px;border:none;width:100%;outline:none;}
+textarea{resize:vertical;min-height:100px;}
+.btn{background:var(--gold);color:var(--white);padding:0.7rem 1.5rem;border-radius:30px;font-weight:600;transition:all 0.4s;border:none;cursor:pointer;}
+.btn:hover{background:#b5945e;}
+.map{margin-top:2rem;border-radius:10px;overflow:hidden;box-shadow:0 3px 8px rgba(0,0,0,0.1);}
+footer{text-align:center;padding:2rem 1rem;background:var(--black);color:var(--gold-light);}
+</style>
+
+
+</head>
+<body class="lock-scroll">
+<section class="hero">
+  <div class="hero-content">
+    <h1>Luxe Locks Lounge</h1>
+    <p>Experience Dublin’s most elegant salon — where style, luxury, and artistry meet.</p>
+    <button class="btn" id="heroBtn">Explore More</button>
+  </div>
+</section>
+<nav>
+  <a href="#about">About</a>
+  <a href="#overview">Overview</a>
+  <a href="#services">Services</a>
+  <a href="#team">Our Team</a>
+  <a href="#contact">Contact</a>
+</nav>
+<section id="about" class="about fade-in">
+  <h2>About Us</h2>
+  <p>Welcome to <strong>Luxe Locks Lounge</strong>, where elegance meets expertise. Located in the heart of Dublin City Centre, our salon provides a serene and sophisticated atmosphere for clients seeking top-tier hair styling, treatments, and personalized service.</p>
+  <p>Founded by lifelong stylists <strong>Clare O’Sullivan</strong> and <strong>Daniel Murphy</strong>, Luxe Locks Lounge is the result of more than <strong>two decades of combined experience</strong> in Ireland’s most prestigious salons. Their vision is simple: blend world-class hairdressing with genuine warmth and luxury. Every guest receives care and creativity that truly reflect who they are.</p>
+</section>
+<!-- OVERVIEW IMAGE -->
+<section id="overview" class="fade-in" style="background:none;box-shadow:none;padding:0;">
+  <img src="https://i.postimg.cc/13B33pW9/Overview.png" alt="Salon Overview" style="width:100%;border-radius:12px;display:block;max-width:1100px;margin:0 auto;box-shadow:0 3px 8px rgba(0,0,0,0.15);" />
+</section>
+<section id="services" class="services fade-in">
+  <h2>Our Services</h2>
+  <div class="services-grid">
+    <div class="service-card"><div class="service-icon">✂️</div><h3>Luxury Cut & Style</h3><p>Precision styling tailored to your individuality and lifestyle.</p></div>
+    <div class="service-card"><div class="service-icon">🎨</div><h3>Colour & Highlights</h3><p>From soft balayage to bold, bespoke colour transformations.</p></div>
+    <div class="service-card"><div class="service-icon">💆‍♀️</div><h3>Keratin Treatments</h3><p>Silky-smooth, frizz-free results that last for weeks.</p></div>
+    <div class="service-card"><div class="service-icon">🌟</div><h3>Style Transformation</h3><p>A complete image refresh guided by expert consultation and artistry.</p></div>
+    <div class="service-card"><div class="service-icon">🧴</div><h3>Hair Loss Treatment & Advice</h3><p>Professional guidance and premium treatments to restore confidence and strength.</p></div>
+    <div class="service-card"><div class="service-icon">💍</div><h3>Bridal Hair</h3><p>Elegant, timeless styling to make your special day unforgettable.</p></div>
+  </div>
+</section>
+<section id="team" class="team fade-in">
+  <h2>Meet Our Team</h2>
+  <div class="team-grid">
+    <div class="team-member">
+      <img src="https://i.postimg.cc/MHfS0Bbg/Emma-Byrne.png" alt="Emma Byrne"><h3>Emma Byrne</h3><p class="role">Creative Director</p><p>With over 15 years of experience, Emma leads Luxe Locks Lounge with a passion for bespoke styles and trendsetting colour artistry.</p>
+    </div>
+    <div class="team-member">
+      <img src="https://i.postimg.cc/g2WxJcGG/Gary-Walsh.png" alt="Gary Walsh"><h3>Gary Walsh</h3><p class="role">Colour Specialist</p><p>Known for his expertise in balayage and vivid colour blends, Gary crafts tones that complement every complexion.</p>
+    </div>
+    <div class="team-member">
+      <img src="https://i.postimg.cc/vTKmbM3F/Aoife-Kelly.png" alt="Aoife Kelly"><h3>Aoife Kelly</h3><p class="role">Treatment Expert</p><p>Aoife ensures every treatment nourishes, restores, and revitalizes your hair.</p>
+    </div>
+    <div class="team-member">
+      <img src="https://i.postimg.cc/HW8n98Lz/Niamh-O-Connor.png" alt="Niamh O’Connor"><h3>Niamh O’Connor</h3><p class="role">Bridal Stylist</p><p>With a flair for timeless elegance, Niamh creates unforgettable bridal looks.</p>
+    </div>
+  </div>
+</section>
+<section id="contact" class="contact fade-in">
+  <h2>Contact Us</h2>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3>Get in Touch</h3>
+      <p>📍 12 Grafton Street, Dublin 2, Ireland</p>
+      <p>📞 <a href="tel:+35312345678" style="color:var(--gold)">+353 1 234 5678</a></p>
+      <p>✉️ <a href="mailto:info@luxelockslounge.ie" style="color:var(--gold)">info@luxelockslounge.ie</a></p>
+      <div class="hours"><h4 style="color:var(--gold-light);margin-top:1rem;">Opening Hours</h4>
+        <table>
+          <tr><td>Mon–Wed:</td><td>9:00–18:00</td></tr>
+          <tr><td>Thu–Fri:</td><td>9:00–20:00</td></tr>
+          <tr><td>Sat:</td><td>9:00–17:00</td></tr>
+          <tr><td>Sun:</td><td>Closed</td></tr>
+        </table>
+      </div>
+    </div>
+    <form class="contact-form" onsubmit="handleSubmit(event)">
+      <h3>Send an Enquiry</h3>
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </div>
+  <div class="map">
+    <iframe src="https://www.google.com/maps?q=12+Grafton+Street,+Dublin,+Ireland&output=embed" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+</section>
+<footer><p>&copy; <span id="year"></span> Luxe Locks Lounge — All Rights Reserved</p></footer>
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+function handleSubmit(e){e.preventDefault();alert("Thank you! We'll get back to you shortly.");e.target.reset();}
+const faders=document.querySelectorAll(".fade-in");
+const observer=new IntersectionObserver((entries,obs)=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");obs.unobserve(entry.target);}});},{threshold:0.2});
+faders.forEach(f=>observer.observe(f));
+document.getElementById("heroBtn").addEventListener("click",()=>{document.body.classList.remove("lock-scroll");document.getElementById("about").scrollIntoView({behavior:"smooth"});});
+</script>
+</body>
+</html>
